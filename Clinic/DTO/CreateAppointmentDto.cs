@@ -1,5 +1,4 @@
-﻿using Clinic.Core.Entities;
-using Clinic.Core.Enums;
+﻿using Clinic.Core.Enums;
 
 namespace Clinic.DTO
 {

@@ -5,7 +5,7 @@ using System.Runtime.Serialization;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Clinic.Core.Entities
+namespace Clinic.Core.Enums
 {
     public enum VisitType
     {
