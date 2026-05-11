@@ -225,17 +225,7 @@ git clone [https://github.com/your-username/clinic-management-system.git](https:
 cd clinic-management-system
 ```
 
----
 
-## Configure Database
-
-Update `appsettings.json`
-
-```json
-"ConnectionStrings": {
-  "DefaultConnection": "Server=.;Database=ClinicDB;Trusted_Connection=True;TrustServerCertificate=True"
-}
-```
 ---
 
 # 📌 Why This Project?
@@ -264,7 +254,3 @@ Backend .NET Developer
 - Clean Architecture
 
 ---
-
-# 📄 License
-
-This project is licensed under the MIT License.
